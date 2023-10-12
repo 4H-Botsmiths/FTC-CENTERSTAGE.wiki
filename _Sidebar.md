@@ -1,3 +1,3 @@
-# [Home](home)
-# Configs
- * [BaseBot](BaseBot)
+* [Home](home)
+* Configs
+  * [BaseBot](BaseBot)
