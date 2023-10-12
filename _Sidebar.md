@@ -1,5 +1,5 @@
-* [Home](home)
-* Configs
-  * [BaseBot](BaseBot)
-  * [Test Stand](Test-Stand)
+## [Home](home)
+## Configs
+* ### [BaseBot](BaseBot)
+* ### [Test Stand](Test-Stand)
   
